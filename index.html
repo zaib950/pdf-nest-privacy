@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Official Privacy Policy for PDF Nest (com.shahzaib.pdfnest) by SZ Tech — details on local document processing, Room database storage, permissions, security, and Google ML Kit OCR SDK disclosures." />
+  <meta name="theme-color" content="#0D254C" />
+  <title>Privacy Policy — PDF Nest | SZ Tech</title>
+  <style>
+    :root {
+      --navy-950: #081834;
+      --navy-900: #0D254C;
+      --navy-800: #1E3A8A;
+      --blue-600: #2563EB;
+      --cyan-500: #0EA5E9;
+      --cyan-400: #38BDF8;
+      --cyan-50: #F0F9FF;
+      --bg: #F8FAFC;
+      --surface: #FFFFFF;
+      --text: #0F172A;
+      --text-muted: #475569;
+      --border: #E2E8F0;
+      --shadow: 0 10px 30px rgba(13, 37, 76, 0.06);
+      --radius: 14px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      font-size: 16px;
+    }
+
+    a {
+      color: var(--blue-600);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover, a:focus-visible {
+      text-decoration: underline;
+    }
+
+    /* Header / Hero */
+    .hero {
+      background: linear-gradient(135deg, var(--navy-950) 0%, var(--navy-900) 55%, var(--navy-800) 100%);
+      color: #FFFFFF;
+      padding: clamp(28px, 5vw, 56px) 18px clamp(28px, 4vw, 48px);
+      border-bottom: 4px solid var(--cyan-400);
+    }
+
+    .container {
+      width: 100%;
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+
+    .logo-badge {
+      width: 58px;
+      height: 58px;
+      flex-shrink: 0;
+      border-radius: 16px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      overflow: hidden;
+      background: var(--navy-900);
+    }
+
+    .hero h1 {
+      margin: 0;
+      font-size: clamp(1.65rem, 3.6vw, 2.35rem);
+      font-weight: 750;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    .hero-sub {
+      margin: 6px 0 0;
+      color: #BAE6FD;
+      font-size: clamp(0.95rem, 2vw, 1.08rem);
+    }
+
+    .meta-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.11);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: #F8FAFC;
+      font-size: 0.86rem;
+      font-weight: 500;
+    }
+
+    .chip strong {
+      color: var(--cyan-400);
+      font-weight: 600;
+    }
+
+    /* Layout */
+    main {
+      padding: 26px 16px 56px;
+    }
+
+    .summary-banner {
+      background: var(--surface);
+      border: 1px solid #BAE6FD;
+      border-left: 5px solid var(--cyan-500);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      box-shadow: var(--shadow);
+      margin-bottom: 22px;
+    }
+
+    .summary-banner h2 {
+      margin: 0 0 8px;
+      font-size: 1.08rem;
+      color: var(--navy-900);
+    }
+
+    .summary-banner p {
+      margin: 0;
+      color: var(--text-muted);
+      font-size: 0.96rem;
+    }
+
+    /* Quick TOC */
+    .toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 20px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .toc-title {
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--navy-800);
+      font-weight: 700;
+      margin: 0 0 12px;
+    }
+
+    .toc-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .toc-links a {
+      background: var(--cyan-50);
+      color: var(--navy-900);
+      border: 1px solid #BAE6FD;
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 0.85rem;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .toc-links a:hover {
+      background: #E0F2FE;
+      border-color: var(--cyan-500);
+      text-decoration: none;
+    }
+
+    /* Content Cards */
+    section.card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: clamp(18px, 3vw, 28px);
+      margin-bottom: 18px;
+      box-shadow: var(--shadow);
+      scroll-margin-top: 18px;
+    }
+
+    section.card h2 {
+      margin: 0 0 12px;
+      color: var(--navy-900);
+      font-size: clamp(1.15rem, 2.2vw, 1.32rem);
+      font-weight: 700;
+      padding-bottom: 10px;
+      border-bottom: 2px solid #F1F5F9;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .sec-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 28px;
+      height: 28px;
+      padding: 0 8px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, var(--navy-900), var(--navy-800));
+      color: var(--cyan-400);
+      font-size: 0.84rem;
+      font-weight: 700;
+    }
+
+    section.card h3 {
+      margin: 16px 0 6px;
+      font-size: 1rem;
+      color: var(--navy-800);
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 12px;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 7px;
+    }
+
+    code {
+      background: #F1F5F9;
+      color: var(--navy-900);
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      word-break: break-word;
+    }
+
+    .notice-box {
+      background: var(--cyan-50);
+      border: 1px solid #BAE6FD;
+      border-radius: 10px;
+      padding: 13px 15px;
+      margin: 12px 0;
+      font-size: 0.94rem;
+      color: var(--navy-900);
+    }
+
+    /* Responsive Table */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      margin-top: 12px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 560px;
+      font-size: 0.92rem;
+    }
+
+    th {
+      background: var(--navy-900);
+      color: #FFFFFF;
+      text-align: left;
+      padding: 11px 14px;
+      font-weight: 600;
+    }
+
+    td {
+      padding: 11px 14px;
+      border-top: 1px solid var(--border);
+      vertical-align: top;
+      color: var(--text);
+    }
+
+    tr:nth-child(even) td {
+      background: #F8FAFC;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .badge-local {
+      background: #DCFCE7;
+      color: #166534;
+    }
+
+    .badge-sdk {
+      background: #E0F2FE;
+      color: #075985;
+    }
+
+    /* Contact Card */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .contact-item {
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+
+    .contact-label {
+      display: block;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    footer {
+      background: var(--navy-950);
+      color: #CBD5E1;
+      padding: 26px 18px;
+      text-align: center;
+      font-size: 0.88rem;
+      border-top: 3px solid var(--navy-800);
+    }
+
+    footer strong {
+      color: #FFFFFF;
+    }
+
+    footer a {
+      color: var(--cyan-400);
+    }
+
+    @media (max-width: 600px) {
+      .hero {
+        padding: 24px 14px;
+      }
+      main {
+        padding: 18px 12px 42px;
+      }
+      section.card {
+        padding: 16px 14px;
+      }
+      .chip {
+        font-size: 0.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="brand-row">
+        <div class="logo-badge" aria-hidden="true">
+          <svg viewBox="0 0 120 120" width="58" height="58" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#0D254C" />
+                <stop offset="100%" stop-color="#1E3A8A" />
+              </linearGradient>
+              <linearGradient id="cyanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#38BDF8" />
+                <stop offset="100%" stop-color="#0EA5E9" />
+              </linearGradient>
+            </defs>
+            <rect width="120" height="120" rx="28" fill="url(#bgGrad)" />
+            <path d="M 26 70 C 26 98, 94 98, 94 70" fill="none" stroke="url(#cyanGrad)" stroke-width="8.5" stroke-linecap="round" />
+            <path d="M 41 23 L 66 23 L 79 36 L 79 79 L 41 79 Z" fill="#FFFFFF" />
+            <path d="M 66 23 L 66 36 L 79 36 Z" fill="#38BDF8" />
+            <line x1="49" y1="46" x2="71" y2="46" stroke="#0D254C" stroke-width="5.2" stroke-linecap="round" />
+            <line x1="49" y1="56" x2="71" y2="56" stroke="#2563EB" stroke-width="5.2" stroke-linecap="round" />
+            <line x1="49" y1="67" x2="62" y2="67" stroke="#0EA5E9" stroke-width="5.2" stroke-linecap="round" />
+          </svg>
+        </div>
+        <div>
+          <h1>Privacy Policy</h1>
+          <p class="hero-sub">PDF Nest &ndash; PDF Reader, Editor &amp; Document Manager</p>
+        </div>
+      </div>
+
+      <div class="meta-chips">
+        <span class="chip"><strong>Developer:</strong> SZ Tech</span>
+        <span class="chip"><strong>Package:</strong> com.shahzaib.pdfnest</span>
+        <span class="chip"><strong>Last Updated:</strong> December 2026</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="summary-banner">
+        <h2>Privacy at a Glance</h2>
+        <p>
+          <strong>PDF Nest</strong> processes your PDFs, Word/text files, images, edits, and encryption strictly on your Android device. SZ Tech does not require user accounts, does not run third-party advertising SDKs, and does not upload your documents, passwords, or PINs to any developer server. When you use on-device OCR text extraction, Google's bundled ML Kit SDK automatically transmits minimal, non-document diagnostic telemetry over encrypted HTTPS to Google as disclosed below.
+        </p>
+      </div>
+
+      <nav class="toc" aria-label="Privacy Policy Sections">
+        <p class="toc-title">On This Page</p>
+        <div class="toc-links">
+          <a href="#overview">1. Overview</a>
+          <a href="#data-collection">2. Data Collection &amp; SDKs</a>
+          <a href="#data-usage">3. How Data Is Used</a>
+          <a href="#document-processing">4. Document Processing &amp; Storage</a>
+          <a href="#permissions">5. Permissions</a>
+          <a href="#security">6. Security</a>
+          <a href="#sharing">7. Data Sharing</a>
+          <a href="#retention">8. Retention &amp; Deletion</a>
+          <a href="#children">9. Children's Privacy</a>
+          <a href="#contact">10. Changes &amp; Contact</a>
+        </div>
+      </nav>
+
+      <section id="overview" class="card">
+        <h2><span class="sec-num">1</span> Overview &amp; Scope</h2>
+        <p>
+          This Privacy Policy explains how <strong>SZ Tech</strong> ("we", "our", or "us") handles information in connection with the Android application <strong>PDF Nest</strong> (package ID: <code>com.shahzaib.pdfnest</code>).
+        </p>
+        <p>
+          We designed PDF Nest with an offline-first architecture. All core document features—reading, annotating, editing, merging, splitting, compressing, converting images or text, password encryption, and local file management—execute directly on your device without requiring an internet connection or a cloud account.
+        </p>
+      </section>
+
+      <section id="data-collection" class="card">
+        <h2><span class="sec-num">2</span> Data Collection &amp; Third-Party SDKs</h2>
+        <p>
+          To be fully transparent and accurate about both our own code and the libraries compiled into PDF Nest, data handling falls into two distinct categories:
+        </p>
+
+        <h3>A. Information Processed Strictly On-Device (Not Transmitted to SZ Tech)</h3>
+        <ul>
+          <li><strong>Document Files &amp; Content:</strong> PDF, DOC, DOCX, TXT, RTF, and image files (JPG/JPEG/PNG) you open, import, convert, edit, or save remain strictly on your device.</li>
+          <li><strong>Local Library Metadata (Room Database):</strong> PDF Nest stores local metadata in an on-device SQLite Room database (<code>pdfnest.db</code>), including document titles, file names, file extensions, Android Storage Access Framework (SAF) URI references, internal app file paths, file sizes, page counts, timestamps, last read page, reading progress percentage, favorite status, custom folders, encryption/Vault flags, cached thumbnail paths, and locally cached OCR text strings.</li>
+          <li><strong>App Preferences &amp; Security Credentials (DataStore):</strong> Display settings, reader theme/zoom defaults, conversion presets, and optional salted cryptographic hashes of your App Lock PIN and Private Vault PIN are stored locally in Android Jetpack DataStore (<code>pdfnest_settings.preferences_pb</code>).</li>
+        </ul>
+
+        <h3>B. Diagnostic Telemetry Collected Automatically by Bundled Google ML Kit SDK</h3>
+        <div class="notice-box">
+          <strong>Important Disclosure (Google ML Kit Text Recognition):</strong> PDF Nest bundles <code>com.google.mlkit:text-recognition</code> to recognize text on PDF pages. While <strong>your document images and extracted text never leave your device</strong>, Google's ML Kit SDK (together with its <code>com.google.android.datatransport:transport-backend-cct</code> component) automatically collects limited technical and performance telemetry and sends it over encrypted HTTPS to Google for SDK diagnostics, stability monitoring, and compatibility.
+        </div>
+        <ul>
+          <li><strong>Telemetry Types Collected by Google ML Kit:</strong> App package name and version, device hardware/model and Android OS version, ML Kit API usage configuration, processing latency/performance statistics, crash/error diagnostics, and an installation-scoped diagnostic identifier.</li>
+          <li><strong>Not Collected by ML Kit:</strong> Your document files, page images, OCR-recognized text, PDF passwords, Vault PINs, name, or email address are <strong>not</strong> sent to Google or SZ Tech.</li>
+          <li><strong>External Reference:</strong> See <a href="https://developers.google.com/ml-kit/terms" target="_blank" rel="noopener noreferrer">Google ML Kit Terms &amp; Privacy Information</a>.</li>
+        </ul>
+
+        <h3>C. Support Communications You Initiate</h3>
+        <p>
+          If you tap <strong>Settings &rarr; Send Feedback</strong> or email us at <a href="mailto:muhammadshahzaib6511@gmail.com">muhammadshahzaib6511@gmail.com</a>, your device's email client opens with our address pre-filled. We receive only the email address and message content you choose to send so we can respond to your support request.
+        </p>
+
+        <h3>D. What PDF Nest Does Not Include</h3>
+        <p>
+          PDF Nest contains <strong>zero advertising SDKs</strong> (no AdMob, no Advertising ID), zero in-app purchase/billing SDKs, zero third-party behavioral analytics (such as Firebase Analytics), and no remote SZ Tech backend servers.
+        </p>
+      </section>
+
+      <section id="data-usage" class="card">
+        <h2><span class="sec-num">3</span> How Data Is Used</h2>
+        <ul>
+          <li><strong>Document Productivity:</strong> On-device files, metadata, and cached thumbnails are used solely to display your document library, remember reading positions, organize folders/favorites, and execute edits, conversions, merges, splits, or compression.</li>
+          <li><strong>App &amp; Vault Security:</strong> Local PIN hashes and system biometric prompts are used only to unlock PDF Nest or your Private Vault when enabled by you.</li>
+          <li><strong>Accessibility (Voice Reader):</strong> When you trigger Voice Reader, visible document text is passed locally to Android's system Text-to-Speech (<code>TextToSpeech</code>) engine configured on your device.</li>
+          <li><strong>SDK Reliability:</strong> Google ML Kit's automated diagnostic telemetry is used by Google solely to maintain SDK performance, stability, and bug diagnostics—never for advertising.</li>
+        </ul>
+      </section>
+
+      <section id="document-processing" class="card">
+        <h2><span class="sec-num">4</span> Document Processing, Database &amp; Storage</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Component / Engine</th>
+                <th>Purpose in PDF Nest</th>
+                <th>Where It Runs</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Apache PDFBox-Android</strong></td>
+                <td>PDF parsing, annotations, text editing, page reordering/rotation, merge, split, compression, watermarks, page numbering, Image/Text-to-PDF, and password protection.</td>
+                <td><span class="badge badge-local">100% On-Device</span></td>
+              </tr>
+              <tr>
+                <td><strong>Android PdfRenderer &amp; EXIF</strong></td>
+                <td>High-resolution PDF page rendering and reading image orientation (<code>ExifInterface</code>) during lossless Image-to-PDF conversion.</td>
+                <td><span class="badge badge-local">100% On-Device</span></td>
+              </tr>
+              <tr>
+                <td><strong>Android Room &amp; DataStore</strong></td>
+                <td>Stores document library records, reading history, user settings, and salted PIN hashes locally (<code>pdfnest.db</code> &amp; <code>pdfnest_settings.preferences_pb</code>).</td>
+                <td><span class="badge badge-local">100% On-Device</span></td>
+              </tr>
+              <tr>
+                <td><strong>Android System Text-to-Speech</strong></td>
+                <td>Reads extracted document text aloud using your device's active TTS voice engine.</td>
+                <td><span class="badge badge-local">Device System TTS</span></td>
+              </tr>
+              <tr>
+                <td><strong>Google ML Kit Text Recognition</strong></td>
+                <td>Runs OCR text recognition offline on page images; SDK emits HTTPS diagnostic/performance metrics to Google.</td>
+                <td><span class="badge badge-sdk">OCR Local &bull; Telemetry HTTPS</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="permissions" class="card">
+        <h2><span class="sec-num">5</span> App Permissions</h2>
+        <p>
+          PDF Nest adheres to Android's principle of least privilege. It does <strong>not</strong> request <code>CAMERA</code>, <code>MANAGE_EXTERNAL_STORAGE</code> (All Files Access), legacy broad storage permissions (<code>READ_EXTERNAL_STORAGE</code> / <code>WRITE_EXTERNAL_STORAGE</code>), contacts, or location permissions.
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Permission</th>
+                <th>Source</th>
+                <th>Why It Is Present &amp; How It Is Used</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>USE_BIOMETRIC</code> / <code>USE_FINGERPRINT</code></td>
+                <td>App Manifest &amp; AndroidX Biometric</td>
+                <td>Used only when you enable Biometric App Lock in Settings to authenticate via fingerprint, face unlock, or device credentials.</td>
+              </tr>
+              <tr>
+                <td><strong>Storage Access Framework (SAF)</strong><br /><em>(User-granted URI permissions)</em></td>
+                <td>Android System Picker</td>
+                <td>Grants temporary or persisted access strictly to the specific files or folders you select via Android's document/folder picker. You can revoke persisted folder access anytime in Settings.</td>
+              </tr>
+              <tr>
+                <td><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code></td>
+                <td>Merged transitively by Google ML Kit SDK</td>
+                <td>Not used by SZ Tech app code. Used exclusively by the bundled Google ML Kit SDK's transport layer to deliver encrypted HTTPS diagnostic/performance telemetry.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="security" class="card">
+        <h2><span class="sec-num">6</span> Security Practices</h2>
+        <ul>
+          <li><strong>Salted Cryptographic PIN Hashing:</strong> App Lock and Private Vault PINs are never saved in plaintext or logged. Each PIN is hashed using a random 16-byte cryptographic salt (<code>SecureRandom</code>) and <code>SHA-256</code>, verified via constant-time comparison (<code>MessageDigest.isEqual</code>).</li>
+          <li><strong>PDF AES-256 Encryption:</strong> When you protect a PDF with a password, PDF Nest applies 256-bit AES encryption locally using PDFBox <code>StandardProtectionPolicy</code> (<code>encryptionKeyLength = 256</code>) and never retains your PDF passwords.</li>
+          <li><strong>Private Storage &amp; Backup Exclusions:</strong> Files moved to the Private Vault reside in app-private storage (<code>files/Vault/</code>). Android cloud backup (<code>backup_rules.xml</code>) and device-to-device transfer rules (<code>data_extraction_rules.xml</code>) explicitly exclude the <code>Vault</code> directory, DataStore preferences, and the Room database (<code>pdfnest.db*</code>).</li>
+          <li><strong>Restricted Component &amp; File Sharing Boundaries:</strong> Only the main launcher activity (including standard file-viewing intents for PDF, DOC, DOCX, TXT, and RTF) is exported. Temporary file sharing uses a non-exported <code>FileProvider</code> granting access only when you explicitly tap Share or Print.</li>
+          <li><strong>Hardened In-App Policy Viewer:</strong> The offline Privacy Policy viewer disables JavaScript and file/content URI access inside <code>WebView</code>.</li>
+          <li><strong>Encrypted Transit:</strong> All Google ML Kit SDK diagnostic transmissions occur over encrypted HTTPS.</li>
+        </ul>
+      </section>
+
+      <section id="sharing" class="card">
+        <h2><span class="sec-num">7</span> Data Sharing &amp; Third-Party Disclosures</h2>
+        <p>
+          <strong>SZ Tech does not sell, rent, or trade your personal data or documents.</strong>
+        </p>
+        <ul>
+          <li><strong>User-Initiated Sharing:</strong> Documents are shared with other apps (such as email, messaging, or printing services) solely when you explicitly tap <strong>Share</strong>, <strong>Print</strong>, or <strong>Save</strong> to an external folder.</li>
+          <li><strong>Third-Party SDK Provider (Google LLC):</strong> As detailed in Section 2B, technical SDK diagnostic telemetry generated by Google ML Kit Text Recognition is transmitted directly to Google under Google's SDK policies and is not shared with advertisers or data brokers.</li>
+        </ul>
+      </section>
+
+      <section id="retention" class="card">
+        <h2><span class="sec-num">8</span> Data Retention &amp; User Deletion Controls</h2>
+        <p>
+          Because SZ Tech does not maintain user accounts or cloud servers storing your documents, all local app data stays under your direct control on your device until you remove it:
+        </p>
+        <ul>
+          <li><strong>Delete Individual Documents:</strong> Remove managed files or Private Vault entries directly from the Files or Home screens.</li>
+          <li><strong>Clear History, Caches &amp; Permissions:</strong> Go to <strong>Settings</strong> to clear reading history, clear cached thumbnails/rendered bitmaps, or revoke persisted SAF folder permissions.</li>
+          <li><strong>Remove App Lock / Vault Protection:</strong> Disable App Lock or manage Vault settings directly inside Settings.</li>
+          <li><strong>Complete Local Erasure:</strong> Uninstalling PDF Nest permanently deletes the local Room database, DataStore preferences, cached files, and app-private Vault documents from your device. (Files saved by you into external device folders via SAF remain in your chosen folder unless you delete them.)</li>
+          <li><strong>Support Emails:</strong> If you emailed us for support, you may email <a href="mailto:muhammadshahzaib6511@gmail.com">muhammadshahzaib6511@gmail.com</a> at any time to request deletion of your support correspondence.</li>
+        </ul>
+      </section>
+
+      <section id="children" class="card">
+        <h2><span class="sec-num">9</span> Children's Privacy</h2>
+        <p>
+          PDF Nest is a general productivity and document management application and is not directed to children under the age of 13 (or the equivalent minimum age of digital consent in your jurisdiction). SZ Tech does not knowingly collect personal information from children. If you believe a child has provided personal information to us via support email, please contact us so we can delete it promptly.
+        </p>
+      </section>
+
+      <section id="contact" class="card">
+        <h2><span class="sec-num">10</span> Changes to This Policy &amp; Contact Information</h2>
+        <p>
+          We may update this Privacy Policy periodically to reflect application updates, SDK changes, or legal requirements. Updates will be posted on this page with a revised "Last Updated" date and bundled into future updates of PDF Nest.
+        </p>
+        <div class="contact-grid">
+          <div class="contact-item">
+            <span class="contact-label">Developer / Publisher</span>
+            <strong>SZ Tech</strong>
+          </div>
+          <div class="contact-item">
+            <span class="contact-label">Application &amp; Package</span>
+            <strong>PDF Nest</strong> (<code>com.shahzaib.pdfnest</code>)
+          </div>
+          <div class="contact-item">
+            <span class="contact-label">Privacy &amp; Support Email</span>
+            <a href="mailto:muhammadshahzaib6511@gmail.com">muhammadshahzaib6511@gmail.com</a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p><strong>PDF Nest</strong> &bull; Developed by <strong>SZ Tech</strong> &bull; <a href="mailto:muhammadshahzaib6511@gmail.com">muhammadshahzaib6511@gmail.com</a></p>
+      <p style="margin-top: 6px; font-size: 0.82rem; color: #94A3B8;">Package: <code>com.shahzaib.pdfnest</code> &bull; Hosted Privacy Policy for Google Play &amp; In-App Reference</p>
+    </div>
+  </footer>
+</body>
+</html>
